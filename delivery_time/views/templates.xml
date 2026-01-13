@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="product_pincode_check" inherit_id="website_sale.product" name="Pincode Check">
+        <xpath expr="//div[@id='add_to_cart_wrap']" position="after">
+            <div class="mt-3 mb-3 sdm_pincode_check">
+                <label for="pincode_input">Check Delivery Availability:</label>
+                <input type="hidden" id="product_id" t-att-value="product.id"/>
+                <div class="input-group">
+                    <input type="text" id="pincode_input" class="form-control" placeholder="Enter Pincode"/>
+                    <button id="check_pincode_btn" class="btn btn-secondary" type="button">Check</button>
+                </div>
+                <div id="pincode_result" class="mt-2 font-weight-bold"></div>
+            </div>
+        </xpath>
+    </template>
+</odoo>

@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_sdm_pincode_delivery,sdm.pincode.delivery,model_sdm_pincode_delivery,base.group_user,1,1,1,1
+access_sdm_pincode_delivery_public,sdm.pincode.delivery public,model_sdm_pincode_delivery,base.group_public,1,0,0,0
